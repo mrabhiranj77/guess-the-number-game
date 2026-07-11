@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number Game</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container-fluid bg-container d-flex justify-content-center align-items-center">
+    <div class="row w-100">
+
+        <div class="col-lg-6 col-md-6 col-12 bg-white text-center p-5">
+            <img
+                class="guess-game-img"
+                src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/guess-game-img.png"
+                alt="Guess Game">
+
+            <p class="game-description">
+                Find the correct number between <strong>1 and 100</strong>
+            </p>
+        </div>
+
+        <div class="col-lg-6 col-md-6 col-12 guess-bg-container text-center">
+
+            <h1 class="guess-heading">
+                🎯 Guess The Number
+            </h1>
+
+            <input
+                type="number"
+                id="userInput"
+                class="user-input"
+                placeholder="Enter a number">
+
+            <br>
+
+            <button class="btn btn-warning check-guess mt-4" onclick="checkGuess()">
+                Check Guess
+            </button>
+
+            <p class="game-result mt-4" id="gameResult">
+                Start guessing...
+            </p>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
